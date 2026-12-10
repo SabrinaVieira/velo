@@ -1,0 +1,2 @@
+# velo
+Projeto curso AutomatizAi
